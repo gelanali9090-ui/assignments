@@ -1,27 +1,19 @@
-# Assignments
+# Data Structure Assignment 2
 
-**Student Name:** Jilan Ali Ahsan Saleh  
-**Major:** Artificial Intelligence  
-**Group:** G2  
-**Course:** Data Structures (Practical)
+**Student:** Jilan Ali Ahsan (جيلان علي احسن)  
+**Group:** 2  
+**Major:** Artificial Intelligence
 
-## Assignment 1
+## Contents
+- `THEORETICAL_QUESTION.pdf`: Answer to the theoretical Graph question.
+- `src/assignment_1/Question1_ReverseStringUsingStack.java`: Reverse a string using Stack.
+- `src/assignment_1/Question2_SortStackUsingAnotherStack.java`: Sort a Stack using one additional Stack.
+- `src/assignment_1/Question3_ReverseQueue.java`: Reverse a Queue.
+- `src/assignment_1/Question4_PriorityQueueSmallestFirst.java`: Priority Queue; smallest value is removed first.
+- `src/assignment_1/Question5_MergeTwoSortedQueues.java`: Merge two sorted Queues.
 
-The odd-numbered lab questions were selected:
+## Important submission note
+The assignment sheet explicitly asks for a GitHub repository named **Assignments**, an assignment folder containing a package named **assignment_1**, a README with the student's name and group, comments identifying each question, and code that is neat, readable, and runs without errors. The package name `assignment_1` is retained exactly as printed on the sheet, although the assignment title is Assignment_2.
 
-- **Question 1:** Write a program to clone an array.
-  - Source file: `CloneArray.java`
-- **Question 3:** Write a program in Java to remove a specific element from an array.
-  - Source file: `RemoveSpecificElement.java`
-
-## Package
-
-Both Java programs are in the package:
-
-`assignment_1`
-
-## Notes
-
-- Each program includes comments identifying its question.
-- Each program has its own `main` method and can be run independently.
-- The examples use predefined array values because the assignment instructions do not require keyboard input.
+## Running the Java questions
+Each question is a separate Java file with its own `main` method. In an IDE, place the files under `src/assignment_1/` and run the desired class. The Java version should support generics and the standard collections library (Java 8 or later).
